@@ -1,0 +1,11 @@
+uploads/
+upgrade/
+upgrade-temp-backup/
+plugins/
+updraft/
+webtoffee_export/
+litespeed/
+*.log
+*.sql
+.DS_Store
+node_modules/

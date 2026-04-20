@@ -1,0 +1,20 @@
+/*
+Theme Name: Zoomy
+Theme URI: https://wordpress-theme.spider-themes.net/zoomy/
+Author: Spider Themes
+Author URI: https://themeforest.net/user/spider-themes/portfolio
+Description: Zoomy is clean, modern and unique WordPress Theme that has beautiful design and unique features. This will be the best suited for your educational purpose website like university, college, school, kindergarten, online courses, blog, academy, courses, education, education center, tuition, tutoring, business, institute, learning, teacher and much more. This Theme is suitable for Education Course Learning Management System website. It has a fully responsive layout. It fits perfectly on various displays and resolutions from regular desktop screens to tablets, iPads, iPhones and small mobile devices.
+Version: 1.0.5
+Requires at least: 5.0
+Tested up to: 6.5.4
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: zoomy
+*/
+
+:root {
+    --brand_color: var(--accent_solid_color_opt, #FF723A);
+    --secondary_color: var(--secondary_color_opt, black);
+    --p_color: var(--paragraph_color_opt, black);
+}

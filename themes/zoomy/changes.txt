@@ -1,0 +1,32 @@
+------- Version 1.0.5 (July 08, 2024) ------
+New: Added `Spider Elements` plugin the plugin has offer 20+ more widgets.
+Tweaked: Compatible with WordPress Latest Version to (6.5.4)
+Fixed: Deprecated some functions in the Elementor widgets.
+Fixed: Deprecated some functions in the demo importer.
+Removed: Pro Elements from the Zoomy Core plugin. If you want to use the Pro Elements, you need to install it separately.
+
+
+------- Version 1.0.4 (May 16, 2023) ------
+Fixed: ACF plugin source url updated
+Fixed: Responsive issues
+Fixed: Instructor profile rating
+Tweaked: One click demo import contents updated
+
+------- Version 1.0.3 (June 27, 2022) ------
+New: Added Child Theme (included in the theme package)
+Fixed: Lesson title was teaming automatically on course details page
+Tweaked: If right sidebar content empty on the course details page, the main content area will take the fullwidth
+
+------- Version 1.0.2 (June 24, 2022) ------
+Fixed: Removed Pro Elements from tgm
+
+------- Version 1.0.1 (May 24, 2022) ------
+Fixed: Reduced pagination extra spaces
+Tweaked: Section heading improved
+Tweaked: Widget title improved
+Tweaked: Course and blog meta improved
+Tweaked: One click demo import contents updated
+
+
+------- Version 1.0.0 (May 17, 2022) ------
+Initial Release

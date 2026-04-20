@@ -1,0 +1,1406 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2022-06-27 00:24+0600\n"
+"PO-Revision-Date: 2022-01-28 18:41+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: __;_e;esc_html;esc_html__;esc_attr;esc_attr__;"
+"esc_html_e;esc_attr_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:17 options/opt_404.php:12
+msgid "404"
+msgstr ""
+
+#: 404.php:18 options/opt_404.php:19
+msgid "The page you were looking for doesn't exist"
+msgstr ""
+
+#: comments.php:63
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:73
+msgid "Your name"
+msgstr ""
+
+#: comments.php:74
+msgid "Your email"
+msgstr ""
+
+#: comments.php:77
+msgid "Save my name and email in this browser for the next time I comment."
+msgstr ""
+
+#: comments.php:84
+msgid "Leave a comment"
+msgstr ""
+
+#: comments.php:86
+msgid "Sign in to post your comment or sine up if you dont have any account."
+msgstr ""
+
+#: comments.php:87
+msgid "Write Your Comment"
+msgstr ""
+
+#: course-results.php:43 learnpress/content-archive-course.php:39
+#: learnpress/single/related-course.php:121
+msgid "No courses found!"
+msgstr ""
+
+#: course-results.php:44 learnpress/content-archive-course.php:40
+msgid "There are no available courses!"
+msgstr ""
+
+#: course-results.php:46 learnpress/content-archive-course.php:42
+msgid "Showing only one result"
+msgstr ""
+
+#: course-results.php:55 learnpress/content-archive-course.php:50
+#, php-format
+msgid "Showing last course of %s results"
+msgstr ""
+
+#: course-results.php:60 learnpress/content-archive-course.php:55
+#, php-format
+msgid "Showing %s-%s of %s results"
+msgstr ""
+
+#: course-results.php:78
+msgid "Filter By : "
+msgstr ""
+
+#: functions.php:51
+msgid "Main Menu"
+msgstr ""
+
+#: inc/classes/Zoomy_Walker_Comment.php:53
+msgid "Reply"
+msgstr ""
+
+#: inc/classes/Zoomy_helper.php:69 options/opt_course.php:34
+msgid "Course Details"
+msgstr ""
+
+#: inc/classes/Zoomy_helper.php:72 inc/classes/Zoomy_helper.php:87
+msgid "Search result for: \""
+msgstr ""
+
+#: inc/classes/Zoomy_helper.php:80 options/opt_blog.php:22
+msgid "News"
+msgstr ""
+
+#: inc/classes/Zoomy_helper.php:143 page.php:27 single.php:105
+msgid "Pages:"
+msgstr ""
+
+#: inc/demo_config.php:22
+msgid "Install and activate all "
+msgstr ""
+
+#: inc/demo_config.php:24
+msgid "required plugins"
+msgstr ""
+
+#: inc/demo_config.php:25
+msgid "before you click on the \"Import\" button."
+msgstr ""
+
+#: inc/demo_config.php:29
+msgid "After importing a demo, you will find all the pages in "
+msgstr ""
+
+#: inc/demo_config.php:31
+msgid "Pages."
+msgstr ""
+
+#: inc/demo_config.php:32
+msgid "Other pages will be imported along with the main Homepage demo."
+msgstr ""
+
+#: inc/demo_config.php:37
+msgid "If you fail to import the demo data, follow the alternative way"
+msgstr ""
+
+#: inc/demo_config.php:39
+msgid "here."
+msgstr ""
+
+#: inc/demo_config.php:52 inc/template-functions.php:59
+msgid "Home"
+msgstr ""
+
+#: inc/demo_config.php:65
+msgid "Home 02"
+msgstr ""
+
+#: inc/demo_config.php:78
+msgid "Home 03"
+msgstr ""
+
+#: inc/filter_actions.php:84
+msgid "Clear"
+msgstr ""
+
+#: inc/filter_actions.php:85
+msgid "Clear color"
+msgstr ""
+
+#: inc/filter_actions.php:86
+msgid "Default"
+msgstr ""
+
+#: inc/filter_actions.php:87
+msgid "Select default color"
+msgstr ""
+
+#: inc/filter_actions.php:88
+msgid "Select Color"
+msgstr ""
+
+#: inc/filter_actions.php:89
+msgid "Color value"
+msgstr ""
+
+#: inc/plugin_activation.php:39
+msgid "Elementor"
+msgstr ""
+
+#: inc/plugin_activation.php:45
+msgid "Zoomy Core"
+msgstr ""
+
+#: inc/plugin_activation.php:53
+msgid "Advanced Custom Fields-pro"
+msgstr ""
+
+#: inc/plugin_activation.php:60
+msgid "Redux Framework"
+msgstr ""
+
+#: inc/plugin_activation.php:66
+msgid "LearnPress"
+msgstr ""
+
+#: inc/plugin_activation.php:72
+msgid "LearnPress – Course Review"
+msgstr ""
+
+#: inc/plugin_activation.php:78
+msgid "LearnPress – Course Wishlist"
+msgstr ""
+
+#: inc/plugin_activation.php:84
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/plugin_activation.php:90
+msgid "One Click Demo Import"
+msgstr ""
+
+#: inc/sidebars.php:12
+msgid "Primary Sidebar"
+msgstr ""
+
+#: inc/sidebars.php:13
+msgid "Place widgets in sidebar widgets area."
+msgstr ""
+
+#: inc/sidebars.php:23
+msgid "Footer Widgets"
+msgstr ""
+
+#: inc/sidebars.php:24
+msgid "Add widgets here for Footer widgets area"
+msgstr ""
+
+#: inc/template-functions.php:18 template-parts/contents/content.php:61
+msgid "No Comment"
+msgstr ""
+
+#: inc/template-functions.php:20
+msgid " Comment"
+msgstr ""
+
+#: inc/template-functions.php:22
+msgid " Comments"
+msgstr ""
+
+#: inc/template-functions.php:51 options/opt_course.php:5
+msgid "Course"
+msgstr ""
+
+#: inc/template-functions.php:69 options/opt_blog.php:3
+msgid "Blog"
+msgstr ""
+
+#: inc/template-functions.php:81
+msgid "Search results for \""
+msgstr ""
+
+#: inc/template-functions.php:109 inc/template-functions.php:111
+msgid " Min"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:302
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:303
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:305
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:307
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:308
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:360
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:361
+#: inc/tgm/class-tgm-plugin-activation.php:886
+#: inc/tgm/class-tgm-plugin-activation.php:2592
+#: inc/tgm/class-tgm-plugin-activation.php:3618
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:362
+#: inc/tgm/class-tgm-plugin-activation.php:3218
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:363
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:365
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:367
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:369
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:370
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:371
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:372
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:575
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:576
+msgid "Update Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:693
+msgid "Set the parent_slug config variable instead."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:993
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:993
+#: inc/tgm/class-tgm-plugin-activation.php:996
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:996
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2041
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2332
+msgid "Required"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2335
+msgid "Recommended"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2351
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2354
+msgid "External Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2357
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2374
+msgid "Not Installed"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2378
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2380
+msgid "Active"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2386
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2389
+msgid "Requires Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2392
+msgid "Update recommended"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2549
+msgid "Installed version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2557
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2569
+msgid "Available version:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2592
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2606
+msgid "Plugin"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2607
+msgid "Source"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2608
+msgid "Type"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2612
+msgid "Version"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2613
+msgid "Status"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2662
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2667
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2673
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2743
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2776
+msgid "Install"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2782
+msgid "Update"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2785
+msgid "Activate"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2816
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2818
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2859
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2861
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2967
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:2993
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3217
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3536
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3539
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3541
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3545
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3547
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3547
+#: inc/tgm/class-tgm-plugin-activation.php:3555
+msgid "Show Details"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3547
+#: inc/tgm/class-tgm-plugin-activation.php:3555
+msgid "Hide Details"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3548
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3550
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3553
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3555
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3556
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/tgm/class-tgm-plugin-activation.php:3558
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: learnpress/content-course-archive.php:19
+#: learnpress/content-single-course.php:225
+#: learnpress/pages/archive-profile.php:192
+#: learnpress/single/related-course.php:37
+#, php-format
+msgid "%s out of 5 stars"
+msgstr ""
+
+#: learnpress/content-course-archive.php:58
+#: learnpress/pages/archive-profile.php:241 single.php:61
+msgid "Time Icon"
+msgstr ""
+
+#: learnpress/content-course-archive.php:61
+#: learnpress/pages/archive-profile.php:243
+msgid " Class"
+msgstr ""
+
+#: learnpress/content-course-archive.php:65
+#: learnpress/single/related-course.php:101
+msgid "Chart Icon"
+msgstr ""
+
+#: learnpress/content-course-archive.php:69
+#: learnpress/pages/archive-profile.php:252
+#: learnpress/single/related-course.php:106
+msgid "User Icon"
+msgstr ""
+
+#: learnpress/content-course-archive.php:72
+msgid "+"
+msgstr ""
+
+#: learnpress/content-single-course.php:57
+msgid " By"
+msgstr ""
+
+#: learnpress/content-single-course.php:74
+#: learnpress/content-single-course.php:253
+msgid "Login to review"
+msgstr ""
+
+#: learnpress/content-single-course.php:75
+msgid "Add to wishlist"
+msgstr ""
+
+#: learnpress/content-single-course.php:79
+msgid "Share"
+msgstr ""
+
+#: learnpress/content-single-course.php:158
+msgid " Lessons"
+msgstr ""
+
+#: learnpress/content-single-course.php:214
+#: template-parts/contents/content-grid.php:20
+#: template-parts/contents/content-video.php:18
+#: template-parts/contents/content.php:18
+msgid "Featured"
+msgstr ""
+
+#: learnpress/content-single-course.php:267
+msgid "Enrolled "
+msgstr ""
+
+#: learnpress/content-single-course.php:276
+msgid "Date"
+msgstr ""
+
+#: learnpress/content-single-course.php:281
+msgid "Language"
+msgstr ""
+
+#: learnpress/content-single-course.php:282
+msgid "English"
+msgstr ""
+
+#: learnpress/content-single-course.php:288
+msgid "Meet Your Teacher"
+msgstr ""
+
+#: learnpress/content-single-course.php:305
+msgid "Related Skills"
+msgstr ""
+
+#: learnpress/course-review.php:15
+msgid "Write a review"
+msgstr ""
+
+#: learnpress/course-review.php:19
+msgid "Title"
+msgstr ""
+
+#: learnpress/course-review.php:23
+msgid "Content"
+msgstr ""
+
+#: learnpress/course-review.php:27
+msgid "Rating"
+msgstr ""
+
+#: learnpress/course-review.php:39
+msgid "Submit Review"
+msgstr ""
+
+#: learnpress/course-review.php:41
+msgid "Cancel"
+msgstr ""
+
+#: learnpress/filter-category-dropdown.php:20
+msgid "All"
+msgstr ""
+
+#: learnpress/filter-order.php:4
+msgid "Select Order"
+msgstr ""
+
+#: learnpress/filter-order.php:5
+msgid "Sort by: Ascending"
+msgstr ""
+
+#: learnpress/filter-order.php:6
+msgid "Sort by: Descending"
+msgstr ""
+
+#: learnpress/filter-order.php:7
+msgid "Sort by: Date"
+msgstr ""
+
+#: learnpress/filter-order.php:8
+msgid "Sort by: Popularity"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:22
+msgid "Instructor"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:37
+msgid "Instructor Profile"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:40
+msgid "Name : "
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:47
+msgid "Mobile Num: "
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:56
+msgid "Role : "
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:63
+msgid "Email : "
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:70
+msgid "Website : "
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:108
+msgid "Courses Info"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:134
+#: learnpress/pages/archive-profile.php:142
+msgid " Courses"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:137 options/opt_footer.php:16
+msgid "No"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:138
+msgid " Students"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:145
+msgid "+ Courses"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:164
+msgid "Courses"
+msgstr ""
+
+#: learnpress/pages/archive-profile.php:247
+msgid "Bar chart Icon"
+msgstr ""
+
+#: learnpress/pages/profile.php:23
+msgid "This user does not public their profile."
+msgstr ""
+
+#: learnpress/single-course/buttons/purchase.php:28
+msgid "Get Enrolled"
+msgstr ""
+
+#: learnpress/single/related-course.php:9
+msgid "Related Courses"
+msgstr ""
+
+#: learnpress/single/related-course.php:96
+msgid "Clock Icon"
+msgstr ""
+
+#: options/opt-config.php:55
+msgid "Theme Settings"
+msgstr ""
+
+#: options/opt-config.php:56
+msgid "Zoomy Theme Settings"
+msgstr ""
+
+#: options/opt-config.php:126
+msgid "Copyright Zoomy &copy; 2021"
+msgstr ""
+
+#: options/opt_404.php:4
+msgid "404 Error Settings"
+msgstr ""
+
+#: options/opt_404.php:9
+msgid "Title Text"
+msgstr ""
+
+#: options/opt_404.php:16
+msgid "Subtitle"
+msgstr ""
+
+#: options/opt_blog.php:12
+msgid "Blog archive"
+msgstr ""
+
+#: options/opt_blog.php:19
+msgid "Page title"
+msgstr ""
+
+#: options/opt_blog.php:26
+msgid "Blog Layout"
+msgstr ""
+
+#: options/opt_blog.php:27
+msgid "The Blog layout will also apply on the blog category and tag pages."
+msgstr ""
+
+#: options/opt_blog.php:32
+msgid "Standard Layout"
+msgstr ""
+
+#: options/opt_blog.php:36
+msgid "Grid Layout"
+msgstr ""
+
+#: options/opt_blog.php:43
+msgid "Column"
+msgstr ""
+
+#: options/opt_blog.php:47
+msgid "Two"
+msgstr ""
+
+#: options/opt_blog.php:48
+msgid "Three"
+msgstr ""
+
+#: options/opt_blog.php:49
+msgid "Four"
+msgstr ""
+
+#: options/opt_blog.php:58
+msgid "Post title length"
+msgstr ""
+
+#: options/opt_blog.php:59
+msgid "Blog post title length in character"
+msgstr ""
+
+#: options/opt_blog.php:70
+msgid "Post word excerpt"
+msgstr ""
+
+#: options/opt_blog.php:71
+msgid ""
+"If post excerpt empty, the excerpt content will take from the post content. "
+"Define here how much word you want to show along with the each posts in the "
+"blog page."
+msgstr ""
+
+#: options/opt_blog.php:85 options/opt_blog.php:134
+msgid "Post meta"
+msgstr ""
+
+#: options/opt_blog.php:86
+msgid "Show/hide post meta on blog archive page"
+msgstr ""
+
+#: options/opt_blog.php:89 options/opt_blog.php:97 options/opt_blog.php:106
+#: options/opt_blog.php:115 options/opt_blog.php:138 options/opt_blog.php:147
+#: options/opt_blog.php:157 options/opt_blog.php:167 options/opt_blog.php:177
+#: options/opt_blog.php:187 options/opt_course.php:13
+#: options/opt_general.php:30 options/opt_header.php:80
+#: options/opt_header.php:89
+msgid "Show"
+msgstr ""
+
+#: options/opt_blog.php:90 options/opt_blog.php:98 options/opt_blog.php:107
+#: options/opt_blog.php:116 options/opt_blog.php:139 options/opt_blog.php:148
+#: options/opt_blog.php:158 options/opt_blog.php:168 options/opt_blog.php:178
+#: options/opt_blog.php:188 options/opt_course.php:14
+#: options/opt_general.php:31 options/opt_header.php:81
+#: options/opt_header.php:90
+msgid "Hide"
+msgstr ""
+
+#: options/opt_blog.php:94
+msgid "Post date"
+msgstr ""
+
+#: options/opt_blog.php:103
+msgid "Post category"
+msgstr ""
+
+#: options/opt_blog.php:112
+msgid "Author"
+msgstr ""
+
+#: options/opt_blog.php:127
+msgid "Blog single"
+msgstr ""
+
+#: options/opt_blog.php:135
+msgid "Show/hide post meta on blog single page"
+msgstr ""
+
+#: options/opt_blog.php:144
+msgid "Post Author"
+msgstr ""
+
+#: options/opt_blog.php:154
+msgid "Post Date"
+msgstr ""
+
+#: options/opt_blog.php:164
+msgid "Reading Time"
+msgstr ""
+
+#: options/opt_blog.php:174
+msgid "Comment Count"
+msgstr ""
+
+#: options/opt_blog.php:184
+msgid "Social Share"
+msgstr ""
+
+#: options/opt_color.php:5
+msgid "Color Scheme"
+msgstr ""
+
+#: options/opt_color.php:12
+msgid "Accent Color"
+msgstr ""
+
+#: options/opt_color.php:19
+msgid "Secondary Color"
+msgstr ""
+
+#: options/opt_color.php:20
+msgid "Normally used in Titles, Gradient Colors"
+msgstr ""
+
+#: options/opt_color.php:27
+msgid "Paragraph Color"
+msgstr ""
+
+#: options/opt_color.php:28
+msgid "Normally used in meta content, paragraph, doc lists, subtitles, icon"
+msgstr ""
+
+#: options/opt_course.php:10 options/opt_header.php:215
+msgid "Title Bar"
+msgstr ""
+
+#: options/opt_course.php:19
+msgid "Course Archive"
+msgstr ""
+
+#: options/opt_course.php:20 options/opt_course.php:31
+msgid "If you do not want this field, leave the blank."
+msgstr ""
+
+#: options/opt_course.php:23
+msgid "All Courses"
+msgstr ""
+
+#: options/opt_course.php:30
+msgid "Single Course"
+msgstr ""
+
+#: options/opt_course.php:43
+msgid "Banner Background"
+msgstr ""
+
+#: options/opt_course.php:44
+msgid "Insert course banner background"
+msgstr ""
+
+#: options/opt_course.php:45
+msgid "Image priority first then color"
+msgstr ""
+
+#: options/opt_course.php:57
+msgid "Course Result Page"
+msgstr ""
+
+#: options/opt_custom_code.php:4
+msgid "Custom Code"
+msgstr ""
+
+#: options/opt_custom_code.php:11
+msgid "CSS Code"
+msgstr ""
+
+#: options/opt_custom_code.php:12
+msgid "Paste your CSS code here."
+msgstr ""
+
+#: options/opt_custom_code.php:19
+msgid "JS Code"
+msgstr ""
+
+#: options/opt_custom_code.php:20
+msgid "Paste your JS code here."
+msgstr ""
+
+#: options/opt_footer.php:5
+msgid "Footer"
+msgstr ""
+
+#: options/opt_footer.php:13
+msgid "Preset Columns"
+msgstr ""
+
+#: options/opt_footer.php:14
+msgid ""
+"If you enable this switcher, the Footer Widget columns will set as padding-"
+"left (0 + 40px + 90px + 150px) on the demo of Zoomy."
+msgstr ""
+
+#: options/opt_footer.php:15
+msgid "Yes"
+msgstr ""
+
+#: options/opt_footer.php:21
+msgid "Footer Column"
+msgstr ""
+
+#: options/opt_footer.php:26
+msgid "Two Column"
+msgstr ""
+
+#: options/opt_footer.php:27
+msgid "Three Column"
+msgstr ""
+
+#: options/opt_footer.php:28
+msgid "Four Column"
+msgstr ""
+
+#: options/opt_footer.php:38 options/opt_header.php:53
+msgid "Padding"
+msgstr ""
+
+#: options/opt_footer.php:39
+msgid "Padding around the footer columns (Top Right Bottom Left)"
+msgstr ""
+
+#: options/opt_footer.php:53
+msgid "Font colors"
+msgstr ""
+
+#: options/opt_footer.php:59
+msgid "Widget Title Color"
+msgstr ""
+
+#: options/opt_footer.php:65
+msgid "Normal Font color"
+msgstr ""
+
+#: options/opt_footer.php:71
+msgid "Hover Font color"
+msgstr ""
+
+#: options/opt_footer.php:81
+msgid "Background"
+msgstr ""
+
+#: options/opt_footer.php:88 options/opt_general.php:54
+#: options/opt_general.php:86 options/opt_header.php:164
+#: options/opt_menu.php:95
+msgid "Background Color"
+msgstr ""
+
+#: options/opt_footer.php:96
+msgid "Bottom Background Color"
+msgstr ""
+
+#: options/opt_footer.php:97
+msgid "Footer bottom background color"
+msgstr ""
+
+#: options/opt_footer.php:108
+msgid "Footer Bottom"
+msgstr ""
+
+#: options/opt_footer.php:114
+msgid "Copyright Text"
+msgstr ""
+
+#: options/opt_footer.php:117
+msgid "© 2021 All Rights Reserved by Spider-Themes"
+msgstr ""
+
+#: options/opt_general.php:4
+msgid "General"
+msgstr ""
+
+#: options/opt_general.php:12
+msgid "Pre-loader"
+msgstr ""
+
+#: options/opt_general.php:13 options/opt_header.php:246
+msgid "Enable"
+msgstr ""
+
+#: options/opt_general.php:14 options/opt_header.php:247
+msgid "Disable"
+msgstr ""
+
+#: options/opt_general.php:19
+msgid "Back to Top"
+msgstr ""
+
+#: options/opt_general.php:26
+msgid "Back to Top Button"
+msgstr ""
+
+#: options/opt_general.php:27
+msgid "Show/hide back to top button globally settings"
+msgstr ""
+
+#: options/opt_general.php:41
+msgid "Normal Color"
+msgstr ""
+
+#: options/opt_general.php:46 options/opt_general.php:78
+msgid "Icon Color"
+msgstr ""
+
+#: options/opt_general.php:73 options/opt_menu.php:77
+msgid "Hover Color"
+msgstr ""
+
+#: options/opt_header.php:5
+msgid "Header"
+msgstr ""
+
+#: options/opt_header.php:13
+msgid "Logo"
+msgstr ""
+
+#: options/opt_header.php:20
+msgid "Upload Logo"
+msgstr ""
+
+#: options/opt_header.php:21
+msgid "Upload your logo here."
+msgstr ""
+
+#: options/opt_header.php:32
+msgid "Upload Hamburger Logo"
+msgstr ""
+
+#: options/opt_header.php:33
+msgid "Upload your hamburger logo here."
+msgstr ""
+
+#: options/opt_header.php:44
+msgid "Logo dimensions"
+msgstr ""
+
+#: options/opt_header.php:45
+msgid "Set a custom height width for your upload logo."
+msgstr ""
+
+#: options/opt_header.php:54
+msgid ""
+"Padding around the logo. Input the padding as clockwise (Top Right Bottom "
+"Left)"
+msgstr ""
+
+#: options/opt_header.php:70
+msgid "Action Button"
+msgstr ""
+
+#: options/opt_header.php:77
+msgid "Sign In"
+msgstr ""
+
+#: options/opt_header.php:86
+msgid "Button Visibility"
+msgstr ""
+
+#: options/opt_header.php:95
+msgid "Button label"
+msgstr ""
+
+#: options/opt_header.php:96
+msgid "Leave the button label field empty to hide the menu action button."
+msgstr ""
+
+#: options/opt_header.php:99
+msgid "Get Started"
+msgstr ""
+
+#: options/opt_header.php:104
+msgid "Button URL"
+msgstr ""
+
+#: options/opt_header.php:112
+msgid "Button URL Target"
+msgstr ""
+
+#: options/opt_header.php:116
+msgid "Blank (Open in new tab)"
+msgstr ""
+
+#: options/opt_header.php:117
+msgid "Self (Open in the same tab)"
+msgstr ""
+
+#: options/opt_header.php:124
+msgid "Button padding"
+msgstr ""
+
+#: options/opt_header.php:125
+msgid "Padding around the menu action button."
+msgstr ""
+
+#: options/opt_header.php:140
+msgid "Button Colors"
+msgstr ""
+
+#: options/opt_header.php:141
+msgid "Button style attributes on normal (non sticky) mode."
+msgstr ""
+
+#: options/opt_header.php:149
+msgid "Font color"
+msgstr ""
+
+#: options/opt_header.php:156
+msgid "Border Color"
+msgstr ""
+
+#: options/opt_header.php:173
+msgid "Hover Font Color"
+msgstr ""
+
+#: options/opt_header.php:174
+msgid "Font color on hover stats."
+msgstr ""
+
+#: options/opt_header.php:180
+msgid "Hover Border Color"
+msgstr ""
+
+#: options/opt_header.php:187
+msgid "Hover background color"
+msgstr ""
+
+#: options/opt_header.php:188
+msgid "Background color on hover stats."
+msgstr ""
+
+#: options/opt_header.php:221
+msgid "Title-bar padding"
+msgstr ""
+
+#: options/opt_header.php:222
+msgid "Padding around the Title-bar."
+msgstr ""
+
+#: options/opt_header.php:237 options/opt_header.php:243
+msgid "Sticky Header"
+msgstr ""
+
+#: options/opt_menu.php:8
+msgid "Menu"
+msgstr ""
+
+#: options/opt_menu.php:17
+msgid "Normal menu colors"
+msgstr ""
+
+#: options/opt_menu.php:18
+msgid "The following settings will only apply on the normal header mode.."
+msgstr ""
+
+#: options/opt_menu.php:23
+msgid "Item Color"
+msgstr ""
+
+#: options/opt_menu.php:24
+msgid "This is the menu item font color."
+msgstr ""
+
+#: options/opt_menu.php:33
+msgid "Item Hover Color"
+msgstr ""
+
+#: options/opt_menu.php:34
+msgid "Menu item's font color on hover stats."
+msgstr ""
+
+#: options/opt_menu.php:43
+msgid "Item Active Color"
+msgstr ""
+
+#: options/opt_menu.php:44
+msgid "Menu item's font color on active stats."
+msgstr ""
+
+#: options/opt_menu.php:62
+msgid "Dropdown menu colors"
+msgstr ""
+
+#: options/opt_menu.php:63
+msgid "The following settings will only apply on the dropdown header mode.."
+msgstr ""
+
+#: options/opt_menu.php:68
+msgid "Menu Color"
+msgstr ""
+
+#: options/opt_menu.php:86
+msgid "Active Color"
+msgstr ""
+
+#: options/opt_menu.php:111
+msgid "Menu item padding"
+msgstr ""
+
+#: options/opt_menu.php:112
+msgid ""
+"Padding around menu item. Default is 37px 0px 37px 0px. You can reduce the "
+"top and bottom padding to make the menu bar height smaller."
+msgstr ""
+
+#: options/opt_menu.php:122
+msgid "Menu item margin"
+msgstr ""
+
+#: options/opt_menu.php:123
+msgid "Margin around menu item."
+msgstr ""
+
+#: page.php:31 single.php:109
+msgid "Page"
+msgstr ""
+
+#: searchform.php:7
+msgid "Type To Search"
+msgstr ""
+
+#: searchform.php:8
+msgid "Search Now"
+msgstr ""
+
+#: single.php:41 template-parts/contents/content-grid.php:62
+msgid "By "
+msgstr ""
+
+#: single.php:52 template-parts/contents/content-video.php:55
+#: template-parts/contents/content.php:56
+msgid "Date Icon"
+msgstr ""
+
+#: single.php:70 template-parts/contents/content-video.php:59
+#: template-parts/contents/content.php:60
+msgid "Comment Icon"
+msgstr ""
+
+#: single.php:100
+msgid "Tags : "
+msgstr ""
+
+#: template-parts/contents/content-grid.php:52
+msgid "Date : "
+msgstr ""
+
+#: template-parts/contents/content-none.php:15
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/contents/content-none.php:17
+msgid "Sorry, nothing found. Please try again with different keywords."
+msgstr ""
+
+#: template-parts/contents/content-video.php:48
+#: template-parts/contents/content.php:49
+msgid "Read More"
+msgstr ""
+
+#: template-parts/contents/content-video.php:62
+msgid "Comments"
+msgstr ""
+
+#: template-parts/contents/content.php:61
+msgid "1 Comment"
+msgstr ""
+
+#: template-parts/contents/content.php:61
+msgid "% Comments"
+msgstr ""
+
+#: template-parts/footers/footer-normal.php:3
+msgid "© 2022 Spider-Themes. All rights reserved"
+msgstr ""
+
+#: template-parts/header-elements/action-button.php:74
+msgid "Login"
+msgstr ""
+
+#: template-parts/header-elements/action-button.php:75
+msgid "Avatar Icon"
+msgstr ""
